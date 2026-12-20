@@ -1,0 +1,22 @@
+# Python 3.11 or 3.12 recommended
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+matplotlib
+seaborn
+pyarrow
+requests
+jupyter
+ipykernel
+# backend
+fastapi
+uvicorn[standard]
+pydantic
+# database (PostgreSQL)
+sqlalchemy
+psycopg2-binary
+# dev tools
+pytest
+black

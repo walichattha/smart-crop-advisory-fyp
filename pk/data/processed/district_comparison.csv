@@ -1,0 +1,61 @@
+district,province,crop,area_000ha,real_label,predicted_label,p_suitable,p_marginal,p_not_suitable,real_yield,predicted_yield,suitability_model,yield_model,note,correct,yield_error_pct
+Faisalabad,Punjab,cotton,14.16,suitable,marginal,0.10874338624338624,0.5507896825396824,0.3404669312169312,754.915,493.7447677777777,Random Forest,Extra Trees,,0.0,-34.595978649546275
+Multan,Punjab,cotton,109.67,marginal,marginal,0.4778941798941798,0.48524074074074075,0.036865079365079365,593.706,551.7023211111108,Random Forest,Extra Trees,,1.0,-7.07482809486332
+Bahawalpur,Punjab,cotton,265.06,suitable,marginal,0.32023809523809527,0.5669841269841269,0.11277777777777778,656.045,466.581654166666,Random Forest,Extra Trees,,0.0,-28.87962652460334
+Larkana,Sindh,cotton,1.42,suitable,suitable,0.4798852813852815,0.3390829725829726,0.18103174603174604,1061.901,730.9355966666661,Random Forest,Extra Trees,,1.0,-31.167256018530345
+Sanghar,Sindh,cotton,130.95,suitable,suitable,0.927547619047619,0.05519047619047619,0.017261904761904763,1173.928,1009.044526944444,Random Forest,Extra Trees,,1.0,-14.045450236773986
+Hyderabad,Sindh,cotton,6.93,suitable,suitable,0.8170555555555555,0.08005555555555555,0.10288888888888888,1205.209,1118.8175691666684,Random Forest,Extra Trees,,1.0,-7.1681700711936
+Peshawar,Khyber Pakhtunkhwa,cotton,0.0,not_suitable,not_suitable,0.04605555555555556,0.0,0.9539444444444445,,,Random Forest,Extra Trees,yield not tested (crop area < 1000 ha or no real yield),1.0,
+Mardan,Khyber Pakhtunkhwa,cotton,0.0,not_suitable,not_suitable,0.0033333333333333335,0.0030555555555555553,0.9936111111111112,,,Random Forest,Extra Trees,yield not tested (crop area < 1000 ha or no real yield),1.0,
+Swat,Khyber Pakhtunkhwa,cotton,0.0,not_suitable,not_suitable,0.0,0.0,1.0,,,Random Forest,Extra Trees,yield not tested (crop area < 1000 ha or no real yield),1.0,
+Nasirabad,Balochistan,cotton,3.78,marginal,marginal,0.27151587301587304,0.500984126984127,0.22749999999999995,414.656,553.2663822222219,Random Forest,Extra Trees,,1.0,33.42780092949863
+Lasbela,Balochistan,cotton,16.05,marginal,marginal,0.27517724867724874,0.5796984126984127,0.14512433862433866,460.324,650.3296147222226,Random Forest,Extra Trees,,1.0,41.27649540806531
+Quetta,Balochistan,cotton,0.0,not_suitable,not_suitable,0.0355,0.017404761904761906,0.9470952380952381,,,Random Forest,Extra Trees,yield not tested (crop area < 1000 ha or no real yield),1.0,
+Faisalabad,Punjab,maize,54.7,suitable,suitable,0.49771895129514016,0.013680099693895751,0.48860094901096407,7.06,7.292618422069183,SVM (RBF),SVR (RBF),,1.0,3.294878499563507
+Multan,Punjab,maize,33.6,suitable,suitable,0.5618528669905601,0.012260314081597806,0.425886818927842,6.64,7.183533081145986,SVM (RBF),SVR (RBF),,1.0,8.185739173885331
+Bahawalpur,Punjab,maize,63.3,suitable,not_suitable,0.42418263069980994,0.017825546496479,0.5579918228037112,6.951,7.167922982682857,SVM (RBF),SVR (RBF),,0.0,3.1207449673839327
+Larkana,Sindh,maize,0.0,not_suitable,not_suitable,0.059872630766650066,0.16455884631913845,0.7755685229142115,,,SVM (RBF),SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Sanghar,Sindh,maize,0.33,not_suitable,not_suitable,0.052477572000359775,0.1465446247438332,0.8009778032558069,0.879,,SVM (RBF),SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Hyderabad,Sindh,maize,0.02,not_suitable,not_suitable,0.2115679611277464,0.031361944539186996,0.7570700943330666,1.0,,SVM (RBF),SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Peshawar,Khyber Pakhtunkhwa,maize,23.35,suitable,marginal,0.04003037328435828,0.5464178114190601,0.41355181529658164,2.87,2.4923122491823397,SVM (RBF),SVR (RBF),,0.0,-13.159851944866215
+Mardan,Khyber Pakhtunkhwa,maize,24.37,suitable,suitable,0.5780962574469322,0.01041342319137718,0.41149031936169067,3.218,3.5316197709432444,SVM (RBF),SVR (RBF),,1.0,9.745797729746565
+Swat,Khyber Pakhtunkhwa,maize,64.53,marginal,marginal,0.0399915545834375,0.5368238351631939,0.4231846102533686,1.885,2.636086447313259,SVM (RBF),SVR (RBF),,1.0,39.84543487072992
+Nasirabad,Balochistan,maize,0.0,not_suitable,not_suitable,0.2111936023346093,0.028410996755694293,0.7603954009096964,,,SVM (RBF),SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Lasbela,Balochistan,maize,0.8,not_suitable,not_suitable,0.48067275584161495,0.012824147593038715,0.5065030965653463,1.237,,SVM (RBF),SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Quetta,Balochistan,maize,0.0,not_suitable,not_suitable,0.0506888716846098,0.13398563376560124,0.8153254945497889,,,SVM (RBF),SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Faisalabad,Punjab,rice,47.35,marginal,marginal,0.12445533619570484,0.6177057673906784,0.25783889641361685,2.407,2.8205793703656563,Logistic Regression,SVR (RBF),,1.0,17.182358552790042
+Multan,Punjab,rice,33.18,suitable,marginal,0.28402638745587316,0.5056806444614383,0.2102929680826886,2.552,2.3878108224376136,Logistic Regression,SVR (RBF),,0.0,-6.433745202287872
+Bahawalpur,Punjab,rice,16.18,marginal,suitable,0.55098609069043,0.12534853256552042,0.32366537674404966,2.249,2.7975240677759756,Logistic Regression,SVR (RBF),,0.0,24.38968731774013
+Larkana,Sindh,rice,104.92,suitable,suitable,0.9325206133184629,0.0034888429619160184,0.063990543719621,3.957,3.879970422318795,Logistic Regression,SVR (RBF),,1.0,-1.946666102633426
+Sanghar,Sindh,rice,5.43,suitable,not_suitable,0.32524248601089173,0.04388988731641838,0.6308676266726898,3.477,3.466653075258691,Logistic Regression,SVR (RBF),,0.0,-0.2975819597730529
+Hyderabad,Sindh,rice,0.95,not_suitable,not_suitable,0.14995916779671545,0.006167592756155218,0.8438732394471293,4.126,,Logistic Regression,SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Peshawar,Khyber Pakhtunkhwa,rice,0.01,not_suitable,not_suitable,0.16661564749739932,0.08225106328794013,0.7511332892146605,4.0,,Logistic Regression,SVR (RBF),yield not tested (crop area < 1000 ha or no real yield),1.0,
+Mardan,Khyber Pakhtunkhwa,rice,2.77,marginal,not_suitable,0.10673373663653653,0.292490220340764,0.6007760430226995,1.96,2.208685270670554,Logistic Regression,SVR (RBF),,0.0,12.688024013803778
+Swat,Khyber Pakhtunkhwa,rice,4.07,suitable,not_suitable,0.16322056810793242,0.3172987264821477,0.5194807054099199,3.405,2.4549006602069716,Logistic Regression,SVR (RBF),,0.0,-27.90306431110215
+Nasirabad,Balochistan,rice,60.63,suitable,,,,,3.296,,Logistic Regression,SVR (RBF),no season weather in the data,,
+Lasbela,Balochistan,rice,0.0,not_suitable,,,,,,,Logistic Regression,SVR (RBF),no season weather in the data,,
+Quetta,Balochistan,rice,0.0,not_suitable,,,,,,,Logistic Regression,SVR (RBF),no season weather in the data,,
+Faisalabad,Punjab,sugarcane,79.32,suitable,suitable,0.5570156325156325,0.29198148148148145,0.15100288600288597,76.799,66.62081527777771,Random Forest,Extra Trees,,1.0,-13.253017255722465
+Multan,Punjab,sugarcane,1.62,suitable,suitable,0.9717222222222224,0.02166666666666667,0.00661111111111111,67.84,79.01140277777762,Random Forest,Extra Trees,,1.0,16.467280037997664
+Bahawalpur,Punjab,sugarcane,19.02,suitable,suitable,0.6226653439153439,0.166,0.2113346560846561,74.627,78.22480111111098,Random Forest,Extra Trees,,1.0,4.821044811008057
+Larkana,Sindh,sugarcane,0.79,not_suitable,marginal,0.29661507936507947,0.503904761904762,0.1994801587301587,76.114,,Random Forest,Extra Trees,yield not tested (crop area < 1000 ha or no real yield),0.0,
+Sanghar,Sindh,sugarcane,12.05,marginal,marginal,0.3089920634920635,0.6053412698412699,0.08566666666666667,60.499,63.3234261111111,Random Forest,Extra Trees,,1.0,4.668550077044404
+Hyderabad,Sindh,sugarcane,4.03,suitable,marginal,0.4454907407407407,0.448675925925926,0.10583333333333332,67.95,64.72699333333331,Random Forest,Extra Trees,,0.0,-4.743203335786154
+Peshawar,Khyber Pakhtunkhwa,sugarcane,8.78,marginal,not_suitable,0.2305,0.2907777777777778,0.47872222222222216,51.204,62.3072805555556,Random Forest,Extra Trees,,0.0,21.68440074126162
+Mardan,Khyber Pakhtunkhwa,sugarcane,26.24,marginal,marginal,0.01611111111111111,0.5190555555555556,0.4648333333333335,43.479,45.17244722222217,Random Forest,Extra Trees,,1.0,3.894862398450214
+Swat,Khyber Pakhtunkhwa,sugarcane,0.0,not_suitable,not_suitable,0.0038888888888888883,0.03355555555555556,0.9625555555555555,,,Random Forest,Extra Trees,yield not tested (crop area < 1000 ha or no real yield),1.0,
+Nasirabad,Balochistan,sugarcane,0.0,not_suitable,,,,,,,Random Forest,Extra Trees,no season weather in the data,,
+Lasbela,Balochistan,sugarcane,0.0,not_suitable,,,,,,,Random Forest,Extra Trees,no season weather in the data,,
+Quetta,Balochistan,sugarcane,0.0,not_suitable,,,,,,,Random Forest,Extra Trees,no season weather in the data,,
+Faisalabad,Punjab,wheat,264.3,suitable,suitable,0.7844464695977065,0.20858583091492794,0.006967699487365537,3.764,3.416489444444441,SVM (RBF),Extra Trees,,1.0,-9.23248022198615
+Multan,Punjab,wheat,187.4,suitable,suitable,0.9150060711607353,0.047567328796962925,0.03742660004230173,3.94,3.793971388888892,SVM (RBF),Extra Trees,,1.0,-3.706309926677862
+Bahawalpur,Punjab,wheat,320.1,suitable,suitable,0.6601328210840091,0.32910423895033214,0.010762939965658908,3.84,3.222431111111112,SVM (RBF),Extra Trees,,1.0,-16.08252314814812
+Larkana,Sindh,wheat,57.2,suitable,suitable,0.7151092384013087,0.28132328890895714,0.003567472689734165,3.558,3.156964444444446,SVM (RBF),Extra Trees,,1.0,-11.27137592904873
+Sanghar,Sindh,wheat,125.88,suitable,suitable,0.7401870826515379,0.25350486919265935,0.006308048155802757,2.817,3.3071700000000006,SVM (RBF),Extra Trees,,1.0,17.400425985090536
+Hyderabad,Sindh,wheat,15.28,suitable,suitable,0.6984608500780546,0.297975638771154,0.003563511150791459,3.756,3.02120833333333,SVM (RBF),Extra Trees,,1.0,-19.563143414980562
+Peshawar,Khyber Pakhtunkhwa,wheat,34.25,suitable,marginal,0.23134741949826323,0.7547150505193535,0.013937529982383227,2.739,2.0563326666666666,SVM (RBF),Extra Trees,,0.0,-24.923962516733603
+Mardan,Khyber Pakhtunkhwa,wheat,43.75,suitable,marginal,0.21039030213560483,0.7841923647629765,0.005417333101418837,2.668,2.251634999999999,SVM (RBF),Extra Trees,,0.0,-15.605884557721183
+Swat,Khyber Pakhtunkhwa,wheat,57.25,marginal,marginal,0.2953339451152084,0.6988931977042107,0.005772857180581102,1.878,1.5045422222222182,SVM (RBF),Extra Trees,,1.0,-19.885930659093805
+Nasirabad,Balochistan,wheat,94.1,suitable,suitable,0.764962839203508,0.23107661288205297,0.003960547914438982,3.397,2.996923333333333,SVM (RBF),Extra Trees,,1.0,-11.777352565989599
+Lasbela,Balochistan,wheat,24.99,suitable,suitable,0.7701302256433846,0.22280675835981165,0.007063015996803718,2.692,3.2986625,SVM (RBF),Extra Trees,,1.0,22.535754086181264
+Quetta,Balochistan,wheat,2.04,marginal,marginal,0.3037662931162301,0.6905826706172754,0.0056510362664946075,2.451,2.3238727777777775,SVM (RBF),Extra Trees,,1.0,-5.186749172673301

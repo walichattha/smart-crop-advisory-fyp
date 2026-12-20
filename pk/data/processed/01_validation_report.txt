@@ -1,0 +1,29 @@
+Pakistan crop statistics - build report
+rows parsed (district x crop): 646
+CHECK 1: sum of districts vs published provincial total (tolerance 1% or 0.5 units)
+  -> 0 mismatch(es)
+CHECK 2: sum of provincial totals vs published Pakistan total
+  -> 0 mismatch(es)
+output rows: 1292  | districts: 131  | crops: ['cotton', 'maize', 'rice', 'sugarcane', 'wheat']
+rows published as zero (crop not grown / negligible): 366
+FLAG yield outside plausible range: 11
+  cotton    Balochistan        Jhal Magsi             2022-23  area=    0.01  prod=     0.00  yield=    0.00
+  cotton    Sindh              Kashmore               2022-23  area=    0.03  prod=     0.00  yield=    0.00
+  cotton    Sindh              Larkana                2022-23  area=    0.27  prod=     0.00  yield=    0.00
+  cotton    Sindh              Shikarpur              2022-23  area=    0.28  prod=     0.00  yield=    0.00
+  maize     Balochistan        Chagai                 2022-23  area=    0.69  prod=     0.00  yield=    0.00
+  maize     Balochistan        Sibi                   2022-23  area=    0.05  prod=     0.01  yield=    0.20
+  maize     Punjab             Sialkot                2022-23  area=    5.60  prod=    68.80  yield=   12.29
+  maize     Punjab             Sialkot                2023-24  area=    4.70  prod=    61.90  yield=   13.17
+  rice      Balochistan        Nasirabad              2022-23  area=   48.78  prod=    10.80  yield=    0.22
+  rice      Punjab             Narowal                2022-23  area=   76.00  prod=   584.89  yield=    7.70
+  rice      Sindh              Tando Muhammad Khan    2023-24  area=   16.08  prod=   145.31  yield=    9.04
+FLAG area/production inconsistent (one is zero): 7
+  cotton    Balochistan        Jhal Magsi             2022-23  area=    0.01  prod=     0.00
+  cotton    Balochistan        Musakhel               2023-24  area=    0.00  prod=     0.01
+  cotton    Sindh              Kashmore               2022-23  area=    0.03  prod=     0.00
+  cotton    Sindh              Larkana                2022-23  area=    0.27  prod=     0.00
+  cotton    Sindh              Shikarpur              2022-23  area=    0.28  prod=     0.00
+  maize     Balochistan        Chagai                 2022-23  area=    0.69  prod=     0.00
+  rice      Sindh              Tando Allahyar         2023-24  area=    0.00  prod=     1.44
+NOTE: Cotton production is in thousand bales; yield is computed as kg lint/ha with 170 kg per bale.

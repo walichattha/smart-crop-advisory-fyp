@@ -1,0 +1,23 @@
+dataset,source,url,period,coverage,status
+crop_statistics,MNFSR - Crops Area & Production (District wise) 2023-24,https://mnfsr.gov.pk/SiteImage/Downloads/Cap_2024 updated Final.pdf,"2022-23, 2023-24","Pakistan, 51 crops by district",USED in 01 (5 crops)
+crop_statistics,Punjab CRS - Final Kharif Estimates 2023-24,https://agripunjab.punjab.gov.pk/system/files/Final%20Kharif%20Estimates%202023-24.pdf,"2022-23, 2023-24","Punjab detail (cotton, rice, maize, sugarcane)",cross-check
+crop_statistics,Punjab CRS - Final Kharif Estimates 2024-25,https://agripunjab.punjab.gov.pk/system/files/Final%20Kharif%20Estimates%202024-25.pdf,"2023-24, 2024-25",Punjab detail,to download (adds 2024-25)
+crop_statistics,Punjab CRS - Final Rabi Estimates 2023-24,https://agripunjab.punjab.gov.pk/system/files/Final%20Rabi%20Estimates%202023-24.pdf,"2022-23, 2023-24",Punjab wheat and spring maize,to download
+crop_statistics,Punjab Agriculture Statistics 2024 (Bureau of Statistics Punjab),https://bos.punjab.gov.pk/system/files/PAS%202024.pdf,to 2023-24,Punjab tables by district,to download
+crop_statistics,PBS via Data Darbar - district crop dataset (parquet),https://darbar.adaad.org/datasets/crops-district-fy/,1981-2025 (claimed),Pakistan districts,not checked; download yourself
+district_boundaries,HDX - Pakistan Subnational Administrative Boundaries (COD-AB),https://data.humdata.org/dataset/cod-ab-pak,current,admin level 2 = districts,to download (for coordinates)
+weather,Open-Meteo Historical Weather API,https://open-meteo.com/en/docs/historical-weather-api,1940-present,any lat/lon,use fetch_weather.py
+weather,NASA POWER,https://power.larc.nasa.gov/,1981-present,any lat/lon,alternative
+soil,ISRIC SoilGrids 250 m (modelled),https://docs.isric.org/globaldata/soilgrids/,static,"global; pH, N, SOC, sand/silt/clay","to download (modelled, not lab)"
+soil,VAN - Punjab soil test summaries,https://www.van.com.pk/soil.html?rel=p-ph,~2016-2018,Punjab districts,from earlier work
+soil,PMAS-AAUR apnafarm soil properties,https://ddsdp.uaar.edu.pk/apnafarm/Soil_Prop/,n/a,Pakistan (check coverage),to check
+soil,AARI - Rapid Soil Fertility Lahore annual report 2019-20,https://aari.punjab.gov.pk/system/files/Annual%20Report%202019-20%20Rapid%20Soil%20Fertility%20Lahore.pdf,2019-20,"Punjab, some districts",to check
+agro_ecological_zones,FAO/Govt of Punjab - Agro-Ecological Zones of Punjab (2019),https://pure.aber.ac.uk/ws/portalfiles/portal/31253956/Agro_Ecological_Zones_of_Punjab_Pakistan_CA6938EN_.pdf,2019,Punjab only; national AEZ source still needed,have PDF
+crop_calendar,Punjab CRS - Crops Life Calendar,https://agripunjab.gov.pk/system/files/Crops%20Life%20Calendar2.pdf,n/a,Punjab,have PDF
+crop_calendar,PMD NAMC - Punjab crop calendar,https://weather.gov.pk/namc/crop-calendar/Punjab,n/a,Punjab (check other provinces),to check
+seed_varieties,AARI - wheat varieties,https://agripunjab.gov.pk/aari-cvwheat,current,Punjab,partial (22 rows)
+seed_varieties,AARI - rice varieties,https://agripunjab.gov.pk/aari-cvrice,current,Punjab,partial
+seed_varieties,AARI - cotton varieties,https://agripunjab.gov.pk/aari-cvcotton,current,Punjab,partial
+seed_varieties,AARI - sugarcane varieties,https://agripunjab.gov.pk/aari-cvsugarcane,current,Punjab,partial
+seed_varieties,AARI - maize and millet varieties,https://agripunjab.gov.pk/aari-cvMaizeMillets,current,Punjab,partial
+prototype_ml,Kaggle - Crop Recommendation Dataset (Ingle),https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset,n/a,"India-based benchmark, 2200 rows",for December demo only

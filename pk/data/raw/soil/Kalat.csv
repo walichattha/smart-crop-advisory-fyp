@@ -1,0 +1,2 @@
+district,province,ph,organic_matter_pct,nitrogen_total_g_per_kg,available_p_ppm,available_k_ppm,sand_pct,silt_pct,clay_pct,texture_class,depth_cm,method,source,period,notes
+Kalat,Balochistan,7.6,1.22,1.0,,,45.72,29.15,25.13,loam,0-30,"ISRIC SoilGrids 2.0 mean prediction at district centre point, thickness-weighted 0-30 cm",https://rest.isric.org/soilgrids/v2.0/properties/query,static model (not year-specific),P and K not available from SoilGrids; organic_matter = SOC x 1.724

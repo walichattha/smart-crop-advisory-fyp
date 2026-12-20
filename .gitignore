@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/build/
+**/android/local.properties
+**/android/.gradle/
+**/android/key.properties
+*.keystore
+*.jks
+*.iml
+.idea/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

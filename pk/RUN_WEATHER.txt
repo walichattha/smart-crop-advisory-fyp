@@ -1,0 +1,8 @@
+Weather and soil are ALREADY downloaded (20 Dec 2026). Only re-run if you change the date range or the district list.
+Needs internet + Python:  pip install pandas requests scikit-learn joblib
+  cd pk
+  python ml/fetch_weather.py 2022-01-01 2025-03-31     # resumable; per-district files in data/raw/weather/
+  python ml/fetch_soil.py                              # resumable; ~30-40 min; per-district files in data/raw/soil/
+  python ml/fetch_soil_retry.py                        # only for districts whose centre point returned no soil
+  python ml/build_training_table.py                    # uses 03b_ndvi_monthly.csv if present
+  python ml/train_per_crop.py                          # writes per_crop_results.csv and models/

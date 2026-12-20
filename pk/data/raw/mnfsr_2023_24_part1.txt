@@ -1,0 +1,245 @@
+# Transcribed from MNFSR "Crops Area & Production (District wise) 2023-24" Tables 1,2,3 (wheat, rice, maize).
+# columns: area_2022-23 area_2023-24 production_2022-23 production_2023-24 ; area '000 ha, production '000 tonnes
+@crop wheat
+@prov Punjab
+Attock 190.20 194.3 348.21 374.9
+Rawalpindi 162.68 167.1 340.57 413.8
+Muree 5.66 5.3 8.46 8.1
+Islamabad 33.18 19.8 64.19 48.2
+Jhelum 85.39 88.2 193.87 210.6
+Chakwal 100.76 107.6 178.49 248
+Talagang 53.42 55.4 94.20 90.4
+Sargodha 200.72 222.6 630.12 676.9
+Khushab 123.02 127.5 290.75 290.5
+Mianwali 190.20 204.8 588.45 610
+Bhakkar 163.09 189.4 471.66 550.6
+Faisalabad 233.09 264.3 852.94 994.7
+Toba Tek Singh 130.31 142.9 470.51 542.8
+Jhang 263.44 291.4 934.32 1093.3
+Chiniot 98.34 108.9 368.00 418.5
+Gujrat 159.44 161.1 363.43 375.8
+M.B. Din 133.54 141.2 432.43 446
+Hafizabad 150.94 157.4 595.46 548.8
+Wazirabad 73.65 75.7 235.00 242.4
+Gujranwala 162.28 165.5 544.56 578.7
+Sialkot 190.20 199.1 565.13 592
+Narowal 126.25 127.9 364.83 332.4
+Sheikhupura 228.24 238 755.53 815.7
+Nankana Sahib 128.69 137.6 456.01 534.2
+Lahore 45.73 48.6 159.60 180.6
+Kasur 127.47 146.1 434.32 546.1
+Okara 129.09 156.2 506.44 659.8
+Sahiwal 111.29 131.1 407.77 505.7
+Pakpattan 85.39 106.4 324.77 434
+Multan 173.20 187.4 641.49 738.4
+Lodhran 155.40 169.6 594.74 671.6
+Khanewal 194.25 215.7 726.91 844.9
+Vehari 159.85 206.4 594.24 830.1
+M. Garh 141.23 153.8 460.96 546.9
+Kot Addu 93.08 99.6 269.84 343.5
+Layyah 271.54 274.4 837.94 839.4
+D.G. Khan 220.55 248.1 739.46 912.1
+Rajanpur 185.34 206 649.12 790.6
+Bahawalpur 287.73 320.1 1073.61 1229.2
+Rahimyar Khan 289.34 346.8 1093.66 1408.9
+Bahawalnagar 423.29 450 1563.04 1724.2
+@total 6480.50 7059.30 21225.03 24243.30
+@prov Sindh
+Khairpur 115.52 111.59 336.29 419.13
+Ghotki 107.86 113.53 289.65 392.78
+Sukkur 49.66 52.23 171.77 173.84
+N. Feroze 95.12 148.40 339.50 528.07
+Shaheed Benazir Abad 84.98 93.38 356.66 350.74
+Jacobabad 27.33 38.15 86.52 120.66
+Kashmore 41.96 39.97 121.12 114.58
+Shikarpur 45.32 59.59 127.85 212.03
+Larkana 56.89 57.20 241.70 203.53
+Kambar Shahdat Kot 78.38 115.88 234.16 355.06
+Sanghar 123.79 125.88 348.10 354.60
+Tharparkar 2.38 3.00 5.97 7.71
+Mirpurkhas 73.89 68.99 223.34 204.59
+Umarkot 48.88 43.68 143.05 129.53
+Dadu 79.88 79.75 284.23 252.25
+Jamshoro 42.59 42.98 110.37 144.43
+Hyderabad 15.24 15.28 63.27 57.39
+Matiari 47.60 46.90 188.23 203.96
+Tando Allahyar 36.00 32.87 112.36 107.22
+T.M.Khan 8.22 18.80 26.01 59.46
+Badin 39.63 42.59 90.03 117.87
+Thatta 15.54 27.57 35.49 76.30
+Karachi 1.58 1.98 4.52 5.87
+@total 1238.23 1380.16 3940.17 4591.55
+@prov Khyber Pakhtunkhwa
+Bannu 13.89 13.99 30.35 30.52
+Lakki Marwat 18.32 18.67 20.85 22.54
+D.Ikhan 52.45 52.03 104.26 106.45
+Tank 14.91 16.16 31.35 31.38
+Abbottabad 14.44 14.73 21.86 23.97
+Battagram 7.99 8.37 12.44 13.02
+Haripur 35.26 35.26 55.10 59.02
+Kohistan 2.07 2.08 3.14 3.15
+Torgar 6.18 6.19 8.86 8.88
+Mansehra 34.40 34.33 56.36 56.33
+Kohat 25.39 23.25 40.61 39.52
+Karak 5.90 5.80 3.42 3.85
+Hangu 8.18 7.97 11.43 11.30
+Mardan 44.45 43.75 115.97 116.71
+Sawabi 39.00 39.55 97.40 100.14
+Bunir 49.26 49.03 70.26 66.73
+Chitral 8.35 8.26 16.12 15.86
+Malakand 26.50 25.64 46.41 51.11
+Dir Lower 28.86 28.97 55.86 55.95
+Dir Upper 25.67 26.67 46.71 50.45
+Shangla 25.58 24.70 33.84 31.75
+Swat 58.75 57.25 113.52 107.52
+Peshawar 34.67 34.25 84.93 93.81
+Charsada 35.10 33.26 95.48 94.71
+Nowshera 27.34 28.47 65.80 66.37
+Bajour 36.25 40.28 35.37 70.86
+Khyber 11.15 12.74 17.92 25.61
+Kurram 24.29 27.47 43.13 56.02
+Muhmand 7.42 8.39 9.68 13.23
+N. Waziristan 5.09 5.86 8.40 12.56
+S. Waziristan 8.66 9.90 11.90 14.72
+Oriakzai 4.13 4.81 5.40 8.49
+SD Bannu 4.57 5.19 6.08 9.73
+SD D.I. Khan 4.90 5.56 5.27 8.21
+SD Hassan Khel 1.70 5.19 1.98 10.14
+SD Kohat 4.59 1.88 6.57 3.20
+@total 755.66 765.89 1394.03 1493.80
+@prov Balochistan
+Quetta 2.39 2.04 5.59 5.00
+Pishin 4.97 5.32 13.23 13.23
+K. Abdullah 1.79 1.79 4.28 4.37
+Chagai 6.03 5.98 15.37 14.82
+Nushki 8.42 7.95 21.01 20.14
+Loralai 12.07 12.15 27.62 30.55
+Musa Khail 3.53 2.99 6.73 5.82
+Barkhan 16.75 16.49 42.21 41.88
+Zhob 6.21 6.20 14.34 14.53
+Sherani 1.15 1.20 2.44 2.42
+Killa Saifullah 8.37 8.52 21.37 21.57
+Sibi 17.32 16.14 44.08 37.87
+Harnai 1.54 2.75 3.93 7.01
+Ziarat 0.53 0.61 1.33 1.10
+Kohlu 10.30 9.53 26.03 24.76
+Dera Bughti 27.40 24.53 48.80 48.60
+Nasirabad 93.25 94.10 325.62 319.70
+Jaffarabad 73.98 86.20 214.54 267.22
+Kachhi 30.99 19.37 86.61 52.00
+Bolan 0.00 0.00 0.00 0.00
+Jhal Magsi 58.53 57.22 174.68 170.86
+Kalat 7.58 6.98 19.76 17.78
+Mastung 4.90 1.93 13.18 3.39
+Khuzdar 67.00 57.40 182.51 154.93
+Awaran 21.00 21.08 55.66 55.83
+Kharan 9.73 13.20 25.75 33.86
+Washuk 10.30 9.97 19.98 19.74
+Lasbela 25.52 24.99 71.47 67.27
+Turbat 5.21 4.19 13.57 10.77
+Panjgoor 6.49 8.44 13.64 19.01
+Gwadar 0.42 0.15 0.92 0.10
+@total 543.67 529.40 1516.23 1486.10
+@pakistan 9018.06 9734.75 28075.46 31814.74
+
+@crop rice
+@prov Punjab
+@zero Attock;Rawalpindi;Muree;Islamabad;Chakwal;Talagang
+Jhelum 2.43 2.83 4.83 6.40
+Sargodha 43.71 69.20 83.25 140.51
+Khushab 24.68 25.90 44.41 50.28
+Mianwali 3.24 4.45 8.47 9.82
+Bhakkar 1.00 2.03 1.86 5.50
+Faisalabad 32.37 47.35 72.60 113.95
+Toba Tek Singh 46.13 54.22 119.58 154.14
+Jhang 146.50 191.82 340.17 459.79
+Chiniot 42.00 54.63 106.75 133.16
+Gujrat 34.81 36.83 64.80 69.16
+M.B. Din 83.77 109.67 178.69 249.65
+Hafizabad 149.00 157.42 138.43 352.44
+Wazirabad 0.00 79.72 0.00 161.23
+Gujranwala 258.00 181.30 377.04 394.65
+Sialkot 187.00 203.55 364.35 382.73
+Narowal 76.00 87.82 584.89 176.79
+Sheikhupura 235.92 253.73 538.25 528.65
+Nankana Sahib 108.05 123.84 267.28 279.49
+Lahore 24.68 32.78 52.76 69.43
+Kasur 79.00 105.62 190.01 254.20
+Okara 126.26 154.99 349.42 449.05
+Sahiwal 34.80 46.53 95.27 132.82
+Pakpattan 82.00 103.20 218.06 287.04
+Multan 29.95 33.18 68.74 84.67
+Lodhran 10.92 14.97 24.34 34.30
+Khanewal 45.73 54.23 112.58 145.29
+Vehari 33.00 48.56 84.30 134.77
+M. Garh 28.33 29.14 60.78 67.54
+Kot Addu 0.00 7.28 0.00 14.15
+Layyah 0.81 2.02 1.60 4.60
+D.G. Khan 59.08 64.35 168.42 217.92
+Rajanpur 16.19 24.68 31.41 72.92
+Bahawalpur 10.12 16.18 21.54 36.39
+Rahimyar Khan 28.32 54.63 56.10 124.29
+Bahawalnagar 104.81 125.05 239.02 319.28
+@total 2188.61 2603.70 5070.00 6117.00
+@prov Sindh
+@zero Khairpur;Ghotki;Tharparkar;Mirpurkhas;Umarkot;Karachi
+Sukkur 1.59 1.60 5.37 5.97
+N. Feroze 2.55 8.08 7.61 27.02
+Shaheed Benazir Abad 3.55 3.67 12.38 12.91
+Jacobabad 102.23 115.23 401.89 469.06
+Kashmore 70.16 89.22 177.81 307.78
+Shikarpur 86.95 114.29 299.59 416.24
+Larkana 84.69 104.92 301.99 415.17
+Kambar Shahdat Kot 26.93 92.00 48.22 405.97
+Sanghar 5.69 5.43 17.81 18.88
+Dadu 22.06 49.10 66.38 193.18
+Jamshoro 0.54 0.58 1.59 2.07
+Hyderabad 0.91 0.95 3.36 3.92
+Matiari 0.00 0.46 0.00 1.40
+Tando Allahyar 0.00 0.00 0.00 1.44
+T.M.Khan 11.45 16.08 30.85 145.31
+Badin 124.58 124.80 382.85 429.10
+Thatta 59.44 84.96 254.12 208.71
+@total 603.31 811.37 2011.80 3064.10
+@prov Khyber Pakhtunkhwa
+@zero Abbottabad;Haripur;Karak;Khyber;Muhmand;S. Waziristan;SD Bannu;SD Hassan Khel;SD Kohat
+Bannu 3.07 3.66 5.69 6.80
+Lakki Marwat 0.20 0.21 0.31 0.33
+D.Ikhan 9.29 9.14 25.54 25.76
+Tank 0.72 0.95 1.19 1.61
+Battagram 1.63 1.66 3.58 3.63
+Kohistan 0.08 0.08 0.17 0.17
+Mansehra 1.42 1.37 3.73 3.61
+Kohat 0.01 0.01 0.01 0.01
+Hangu 0.11 0.11 0.20 0.19
+Mardan 2.65 2.77 4.38 5.43
+Sawabi 0.47 0.47 0.77 0.82
+Bunir 0.17 0.23 0.40 0.53
+Chitral 1.83 1.82 5.20 5.10
+Malakand 3.13 4.55 8.86 13.37
+Dir Lower 8.11 8.15 19.64 21.92
+Dir Upper 6.54 7.03 12.37 17.58
+Shangla 1.36 1.38 3.81 3.87
+Swat 4.28 4.07 14.86 13.86
+Peshawar 0.06 0.01 0.22 0.04
+Charsada 0.07 0.06 0.15 0.15
+Nowshera 0.02 0.03 0.05 0.07
+Bajour 4.79 4.77 7.55 7.56
+Kurram 6.00 6.05 17.45 17.60
+N. Waziristan 0.19 0.29 0.30 0.50
+Oriakzai 0.39 0.46 0.70 0.84
+SD D.I. Khan 0.09 0.10 0.15 0.16
+@total 56.67 59.42 137.27 151.50
+@prov Balochistan
+@zero Quetta;Pishin;K. Abdullah;Chagai;Nushki;Loralai;Musa Khail;Barkhan;Zhob;Sherani;Killa Saifullah;Sibi;Ziarat;Kohlu;Kachhi;Kalat;Mastung;Kharan;Washuk;Lasbela;Gwadar
+Harnai 0.05 0.08 0.14 0.21
+Dera Bughti 0.17 0.20 0.47 0.61
+Nasirabad 48.78 60.63 10.80 199.85
+Jaffarabad 75.15 98.72 85.51 319.23
+Jhal Magsi 0.21 0.21 0.16 0.62
+Khuzdar 1.29 1.32 3.24 3.04
+Awaran 0.28 0.27 0.62 0.60
+Turbat 1.02 1.06 2.19 2.43
+Panjgoor 0.02 0.02 0.03 0.06
+@total 126.95 162.51 103.16 526.63
+@pakistan 2975.54 3637.00 7322.23 9859.24
